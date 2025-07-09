@@ -1,6 +1,14 @@
 # Hi there, I'm Jason Achkar Diab! 👋
 
-I'm a passionate developer, innovator, and Coding Expert for AI Training. I love building solutions that blend technology and creativity to make a real impact. Welcome to my GitHub profile!
+I’m a **Software Developer** based in Montreal, QC, with professional experience at **SES & Technologies Ltd.**, **Genetec**, and **Matrox**. I specialize in **full-stack web and mobile development** using technologies like **Angular, React, Next.js, and .NET Core**, and have a strong background in **real-time systems**, including WebRTC and AI/ML integration.
+
+## 🛠 What I Do
+
+- **Full-Stack Development:** Angular, React, Next.js, ASP.NET Core, C#
+- **Backend Engineering:** RESTful and gRPC APIs, SQL Server optimization, LINQ, microservices
+- **DevOps & Cloud:** Docker, Kubernetes, CI/CD pipelines with Azure DevOps, GCP
+- **AI & ML Integration:** GPT-4, OCR-based computer vision for intelligent applications
+- **Database Design:** SQL Server, PostgreSQL, NoSQL (Cosmos DB, MongoDB, Firebase)
 
 ## 🚀 About Me
 
@@ -26,7 +34,7 @@ An interactive mobile application that simulates real-world sales scenarios with
 ### [MaVille – Mobile Application](https://github.com/jasonachkar/MaVille-Final/tree/main)
 A cross-platform mobile app designed to enhance communication between municipalities and residents through real-time tracking, interactive maps, and customizable notifications.
 
-### [FamilyTreeCreator – Web Application](https://tatiana-ancestry.vercel.app/)
+### [FamilyTreeCreator – Web Application](https://familytree-creator.vercel.app/)
 A full-stack platform that lets users document and visualize family genealogy through an intuitive, interactive interface.
 
 ## 🛠️ Skills & Tools
@@ -36,6 +44,12 @@ A full-stack platform that lets users document and visualize family genealogy th
 - **Web Development:** Node.js, React, Next.js, Tailwind CSS, Supabase  
 - **Game Development:** Unreal Engine, Blueprints  
 - **Other:** Agile, Git, API Integration, Cybersecurity, Cloud Computing, Database Design  
+
+## 💡 Fun Facts
+
+- Trilingual: English, French, Arabic
+- Passionate about creating scalable, high-performance software that solves real-world problems
+- Always exploring new tech and building cool side projects!
 
 ## 🤝 Let’s Connect!
 
