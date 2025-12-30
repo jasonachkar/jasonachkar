@@ -1,60 +1,113 @@
-# Hi there, I'm Jason Achkar Diab! 👋
+# 👋 Hi, I’m Jason Achkar Diab
 
-I’m a **Software Developer** based in Montreal, QC, with professional experience at **SES & Technologies Ltd.**, **Genetec**, and **Matrox**. I specialize in **full-stack web and mobile development** using technologies like **Angular, React, Next.js, and .NET Core**, and have a strong background in **real-time systems**, including WebRTC and AI/ML integration.
+I’m a **Software Engineer transitioning into Cybersecurity**, with a strong focus on **Cloud Security (Azure)**, **secure software architecture**, and **DevSecOps**. I bring a **builder-first mindset** to security — combining hands-on development experience with structured security engineering and risk management.
 
-## 🛠 What I Do
+🎓 **MSc Cybersecurity (in progress)** – University of London
+📜 **Certifications:** CompTIA Security+, Microsoft AZ-900, Google Cybersecurity
+📍 Based in Canada · Open to Canada & remote roles
 
-- **Full-Stack Development:** Angular, React, Next.js, ASP.NET Core, C#
-- **Backend Engineering:** RESTful and gRPC APIs, SQL Server optimization, LINQ, microservices
-- **DevOps & Cloud:** Docker, Kubernetes, CI/CD pipelines with Azure DevOps, GCP
-- **AI & ML Integration:** GPT-4, OCR-based computer vision for intelligent applications
-- **Database Design:** SQL Server, PostgreSQL, NoSQL (Cosmos DB, MongoDB, Firebase)
+---
 
-## 🚀 About Me
+## 🔐 What I Focus On
 
-I'm dedicated to exploring the intersection of software development, AI, and game design. Whether I'm training advanced AI models, developing mobile and web applications, or creating immersive games, I'm always eager to learn, experiment, and share my journey.
+* **Cloud Security (Azure-first)**
+  Identity & access management, Defender for Cloud, logging, governance, secure landing zones
 
-## 💻 Coding Expertise
+* **Application & API Security**
+  OWASP Top 10, secure authentication flows, threat modeling, secure SDLC
 
-- **Coding Expert for AI Training:** I specialize in training advanced AI models to boost code generation and comprehension across languages like Python, Java, JavaScript, and C++.
-- **Full-Stack & Mobile Development:** I build innovative, user-centric solutions that deliver real-world value.
-- **Game Development:** I create immersive experiences using Unreal Engine, Blueprints, and C++.
+* **SIEM & Detection Engineering**
+  Log analysis, KQL-based detections, MITRE ATT&CK mapping, security monitoring
 
-## 🔧 Projects
+* **DevSecOps & Automation**
+  CI/CD security gates, SAST/SCA, container scanning, infrastructure-as-code security
 
-### [Personal Portfolio Website](https://jasonachkardiab.com/)
-A modern, responsive website that showcases my projects, skills, and professional journey with interactive elements and smooth animations.
+---
 
-### [Explorer – 3D FPS Game](https://github.com/jasonachkar)
-An immersive 3D adventure game developed with Unreal Engine, featuring dynamic combat, realistic AI behaviors, and engaging storytelling.
+## 🛠 Technical Skills
 
-### [PERSUADE – AI-Powered Sales Training App](https://github.com/jasonachkar/PERSUADE)
-An interactive mobile application that simulates real-world sales scenarios with AI-driven customer interactions, real-time voice and chat features, and personalized training insights.
+### Cybersecurity & Cloud
 
-### [MaVille – Mobile Application](https://github.com/jasonachkar/MaVille-Final/tree/main)
-A cross-platform mobile app designed to enhance communication between municipalities and residents through real-time tracking, interactive maps, and customizable notifications.
+* Azure Security, Azure Entra ID (Azure AD), RBAC, Zero Trust
+* SIEM concepts, detection engineering, incident response
+* Threat modeling (STRIDE), risk assessment
+* CIS Benchmarks, security hardening
+* Secure SDLC & security reviews
 
-### [FamilyTreeCreator – Web Application](https://familytree-creator.vercel.app/)
-A full-stack platform that lets users document and visualize family genealogy through an intuitive, interactive interface.
+### Software Engineering (Security-Oriented)
 
-## 🛠️ Skills & Tools
+* **Languages:** C#, TypeScript, JavaScript, Python, SQL
+* **Backend:** ASP.NET Core, Node.js, REST APIs, JWT, OAuth 2.0
+* **Cloud & DevOps:** Azure, Docker, GitHub Actions, CI/CD
+* **Databases:** PostgreSQL, SQL Server, MongoDB
+* **Testing & Quality:** Unit testing, static analysis, secure coding practices
 
-- **Languages:** C#, Java, C++, Python, Dart, JavaScript, SQL, HTML, CSS  
-- **Mobile Development:** Flutter, Firebase  
-- **Web Development:** Node.js, React, Next.js, Tailwind CSS, Supabase  
-- **Game Development:** Unreal Engine, Blueprints  
-- **Other:** Agile, Git, API Integration, Cybersecurity, Cloud Computing, Database Design  
+---
 
-## 💡 Fun Facts
+## 🚀 Featured Work
 
-- Trilingual: English, French, Arabic
-- Passionate about creating scalable, high-performance software that solves real-world problems
-- Always exploring new tech and building cool side projects!
+### 🔐 Personal Cybersecurity Portfolio
 
-## 🤝 Let’s Connect!
+🌐 **Website:** [https://jasonachkardiab.com](https://jasonachkardiab.com)
 
-I'm always excited to collaborate on innovative projects or just chat about tech. Feel free to explore my repositories or get in touch!
+An enterprise-grade portfolio showcasing **real cybersecurity engineering work**, including:
 
-- **Email:** [jasonachkardiab@gmail.com](mailto:jasonachkardiab@gmail.com)
-- **LinkedIn:** [Jason Achkar Diab](https://www.linkedin.com/in/jason-achkar-diab)
-- **GitHub:** [@jasonachkar](https://github.com/jasonachkar)
+* SIEM detection console with custom query language
+* Threat modeling playground (STRIDE + MITRE ATT&CK)
+* Azure security architecture blueprints
+* DevSecOps CI/CD security pipeline simulator
+
+Built with **Next.js, TypeScript, Tailwind**, and secure-by-design principles.
+
+---
+
+## 📂 Selected Projects
+
+* **Azure Secure Landing Zone (IaC)**
+  Secure Azure baseline with RBAC, network segmentation, logging, and governance
+
+* **SIEM Detection Engineering Pack**
+  KQL detections for authentication abuse, privilege escalation, lateral movement
+
+* **Secure API Gateway Pattern**
+  JWT auth, rate limiting, validation, OWASP API Top 10 mitigations
+
+* **Threat Model – Multi-Tenant CRM**
+  Full STRIDE analysis with data flows, risks, and mitigations
+
+* **DevSecOps CI/CD Security Gates**
+  SAST, dependency scanning, container & IaC security with automated fail gates
+
+(Repositories available on my GitHub profile 👇)
+
+---
+
+## 🎯 Career Direction
+
+I’m aiming for roles such as:
+
+* **Cloud Security Engineer**
+* **Security Engineer / DevSecOps**
+* **Cybersecurity Consultant (GRC / Cloud / AppSec)**
+* **Detection Engineer / SOC Engineering**
+
+I’m particularly interested in environments where **engineering quality, security architecture, and automation** are valued.
+
+---
+
+## 🌍 About Me
+
+* Trilingual: English, French, Arabic
+* Strong communicator — able to translate security risks to technical and non-technical audiences
+* Passionate about building **secure systems, not just finding vulnerabilities**
+
+---
+
+## 🤝 Let’s Connect
+
+* 📧 **Email:** [jasonachkardiab@gmail.com](mailto:jasonachkardiab@gmail.com)
+* 💼 **LinkedIn:** [https://www.linkedin.com/in/jason-achkar-diab](https://www.linkedin.com/in/jason-achkar-diab)
+* 💻 **GitHub:** [https://github.com/jasonachkar](https://github.com/jasonachkar)
+
+---
+
