@@ -43,9 +43,26 @@ I approach security as a builder: design the control, automate it, test it, and 
 
 ### [SecureObs](https://secureobs.com)
 
-A multi-tenant security engineering platform that brings application and infrastructure security checks into a unified workflow.
+**SecureObs is my primary security engineering project:** a multi-tenant platform designed to help engineering teams identify, understand, and manage security risks across application and cloud environments.
 
-Built with **Azure, Terraform, managed identities, Key Vault, private networking, OpenTelemetry, and CI/CD security gates**, with a focus on secure architecture, tenant isolation, and evidence-backed findings.
+Rather than presenting security results as isolated scanner output, SecureObs is built around a structured workflow that turns findings into reviewable engineering evidence. The platform emphasizes clear security context, controlled access, traceability, and practical remediation guidance without attempting to replace human security judgment.
+
+Key engineering areas include:
+
+* Secure multi-tenant architecture and tenant-level data isolation
+* Backend-enforced authorization for protected platform capabilities
+* Azure-hosted infrastructure provisioned and managed through Terraform
+* Managed identities and Key Vault-backed secret handling
+* Private networking and restricted service-to-service communication
+* Security-focused CI/CD validation and automated quality gates
+* Structured audit events, application telemetry, and OpenTelemetry-based observability
+* Evidence-backed findings designed to support technical review and remediation
+* Secure subscription and entitlement handling driven by verified server-side events
+* Threat modeling, secure defaults, and explicit trust boundaries across the platform
+
+SecureObs is both a working product and an ongoing exercise in building a security platform with **defensible architecture, measurable controls, and production-minded engineering practices**.
+
+**[Explore SecureObs](https://secureobs.com)**
 
 ---
 
@@ -87,7 +104,9 @@ Technical writeups and hands-on research covering:
 * Multi-tenant SaaS threat modeling
 * Secure CI/CD and software supply-chain security
 * Detection engineering and cloud breach analysis
+
 **[View the documentation website](https://docs.jasonachkardiab.com/)**
+
 ---
 
 ## Career Focus
