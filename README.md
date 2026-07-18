@@ -1,113 +1,117 @@
-# 👋 Hi, I’m Jason Achkar Diab
+# Hi, I’m Jason Achkar Diab 👋
 
-I’m a **Software Engineer transitioning into Cybersecurity**, with a strong focus on **Cloud Security (Azure)**, **secure software architecture**, and **DevSecOps**. I bring a **builder-first mindset** to security — combining hands-on development experience with structured security engineering and risk management.
+**Platform & Software Engineer focused on Cloud Security, DevSecOps, and Application Security**
 
-🎓 **MSc Cybersecurity (in progress)** – University of London
-📜 **Certifications:** CompTIA Security+, Microsoft AZ-900, Google Cybersecurity
-📍 Based in Canada · Open to Canada & remote roles
+I’m a software engineer at **Genetec**, working across DevOps and platform engineering to automate cloud infrastructure, CI/CD workflows, access management, and internal engineering tooling.
 
----
+I approach security as a builder: design the control, automate it, test it, and make the evidence reviewable.
 
-## 🔐 What I Focus On
-
-* **Cloud Security (Azure-first)**
-  Identity & access management, Defender for Cloud, logging, governance, secure landing zones
-
-* **Application & API Security**
-  OWASP Top 10, secure authentication flows, threat modeling, secure SDLC
-
-* **SIEM & Detection Engineering**
-  Log analysis, KQL-based detections, MITRE ATT&CK mapping, security monitoring
-
-* **DevSecOps & Automation**
-  CI/CD security gates, SAST/SCA, container scanning, infrastructure-as-code security
+🎓 **M.S. in Cybersecurity — Georgia Institute of Technology** *(in progress)*
+🔐 **Credentials:** CompTIA Security+ · Microsoft Certified: Azure Fundamentals · Google Cybersecurity Professional Certificate
+📍 **Montréal, Canada** · Open to Canada-based and remote opportunities
 
 ---
 
-## 🛠 Technical Skills
+## What I Work On
 
-### Cybersecurity & Cloud
+* **Cloud and Platform Security**
+  Identity and access management, RBAC, network isolation, secrets management, logging, governance, and secure Azure architecture
 
-* Azure Security, Azure Entra ID (Azure AD), RBAC, Zero Trust
-* SIEM concepts, detection engineering, incident response
-* Threat modeling (STRIDE), risk assessment
-* CIS Benchmarks, security hardening
-* Secure SDLC & security reviews
+* **DevSecOps and Automation**
+  CI/CD security gates, SAST, SCA, container and IaC scanning, workload identity, policy as code, and infrastructure drift detection
 
-### Software Engineering (Security-Oriented)
+* **Application and API Security**
+  OAuth 2.0, OIDC, JWT validation, authorization, tenant isolation, threat modeling, and OWASP API Security Top 10 controls
 
-* **Languages:** C#, TypeScript, JavaScript, Python, SQL
-* **Backend:** ASP.NET Core, Node.js, REST APIs, JWT, OAuth 2.0
-* **Cloud & DevOps:** Azure, Docker, GitHub Actions, CI/CD
-* **Databases:** PostgreSQL, SQL Server, MongoDB
-* **Testing & Quality:** Unit testing, static analysis, secure coding practices
+* **Detection Engineering**
+  Microsoft Sentinel, KQL analytics rules, MITRE ATT&CK mapping, Detection-as-Code, security monitoring, and SOAR design
 
 ---
 
-## 🚀 Featured Work
+## Core Technologies
 
-### 🔐 Personal Cybersecurity Portfolio
-
-🌐 **Website:** [https://jasonachkardiab.com](https://jasonachkardiab.com)
-
-An enterprise-grade portfolio showcasing **real cybersecurity engineering work**, including:
-
-* SIEM detection console with custom query language
-* Threat modeling playground (STRIDE + MITRE ATT&CK)
-* Azure security architecture blueprints
-* DevSecOps CI/CD security pipeline simulator
-
-Built with **Next.js, TypeScript, Tailwind**, and secure-by-design principles.
+| Area                      | Technologies                                                                           |
+| ------------------------- | -------------------------------------------------------------------------------------- |
+| **Cloud & Platform**      | Azure, Terraform, Azure DevOps, GitHub Actions, Docker                                 |
+| **Security**              | Microsoft Sentinel, KQL, Entra ID, Key Vault, RBAC, STRIDE, MITRE ATT&CK, OWASP        |
+| **Software Engineering**  | C#, .NET, TypeScript, Node.js, Go, Python, PowerShell                                  |
+| **Engineering Practices** | REST APIs, OAuth/OIDC, automated testing, OpenTelemetry, CI/CD, infrastructure as code |
 
 ---
 
-## 📂 Selected Projects
+## Featured Projects
 
-* **Azure Secure Landing Zone (IaC)**
-  Secure Azure baseline with RBAC, network segmentation, logging, and governance
+### [SecureObs](https://secureobs.com)
 
-* **SIEM Detection Engineering Pack**
-  KQL detections for authentication abuse, privilege escalation, lateral movement
+A multi-tenant security engineering platform that brings application and infrastructure security checks into a unified workflow.
 
-* **Secure API Gateway Pattern**
-  JWT auth, rate limiting, validation, OWASP API Top 10 mitigations
-
-* **Threat Model – Multi-Tenant CRM**
-  Full STRIDE analysis with data flows, risks, and mitigations
-
-* **DevSecOps CI/CD Security Gates**
-  SAST, dependency scanning, container & IaC security with automated fail gates
-
-(Repositories available on my GitHub profile 👇)
+Built with **Azure, Terraform, managed identities, Key Vault, private networking, OpenTelemetry, and CI/CD security gates**, with a focus on secure architecture, tenant isolation, and evidence-backed findings.
 
 ---
 
-## 🎯 Career Direction
+### [Microsoft Sentinel Cloud Security Detection Engineering Lab](https://github.com/jasonachkar/microsoft-sentinel-siem-detection)
 
-I’m aiming for roles such as:
+A cloud security lab demonstrating:
 
-* **Cloud Security Engineer**
-* **Security Engineer / DevSecOps**
-* **Cybersecurity Consultant (GRC / Cloud / AppSec)**
-* **Detection Engineer / SOC Engineering**
+* Detection-as-Code with KQL and YAML analytics rules
+* MITRE ATT&CK mapping and detection tuning
+* Terraform-managed Sentinel and Azure Policy patterns
+* Go-based validation and deployment tooling
+* CI/CD security gates and infrastructure drift detection
+* Human-approved SOAR containment design
 
-I’m particularly interested in environments where **engineering quality, security architecture, and automation** are valued.
-
----
-
-## 🌍 About Me
-
-* Trilingual: English, French, Arabic
-* Strong communicator — able to translate security risks to technical and non-technical audiences
-* Passionate about building **secure systems, not just finding vulnerabilities**
+**[View the reviewer demo](https://sentinel-detection-pack.vercel.app)**
 
 ---
 
-## 🤝 Let’s Connect
+### [Secure API Gateway](https://github.com/jasonachkar/secure-api-gateway)
 
-* 📧 **Email:** [jasonachkardiab@gmail.com](mailto:jasonachkardiab@gmail.com)
-* 💼 **LinkedIn:** [https://www.linkedin.com/in/jason-achkar-diab](https://www.linkedin.com/in/jason-achkar-diab)
-* 💻 **GitHub:** [https://github.com/jasonachkar](https://github.com/jasonachkar)
+A TypeScript and Fastify API gateway demonstrating practical application-security controls:
+
+* RS256 JWT authentication and refresh-token rotation
+* RBAC and granular permission enforcement
+* Redis-backed rate limiting and token revocation
+* SSRF protection and request validation
+* Structured security and audit logging
+* Unit and integration testing
 
 ---
 
+### [Cybersecurity Writeups and Research](https://github.com/jasonachkar/cybersecurity-writeups)
+
+Technical writeups and hands-on research covering:
+
+* Cloud IAM and network isolation
+* Azure landing-zone architecture
+* OAuth 2.0 and OIDC security
+* Multi-tenant SaaS threat modeling
+* Secure CI/CD and software supply-chain security
+* Detection engineering and cloud breach analysis
+
+---
+
+## Career Focus
+
+I’m building toward roles in:
+
+* **Cloud Security Engineering**
+* **DevSecOps Engineering**
+* **Application Security**
+* **Security Software Engineering**
+
+I’m particularly interested in teams where security is implemented through **software, infrastructure, automation, and measurable engineering controls**.
+
+---
+
+## Beyond the Code
+
+* Security Champion helping engineers apply secure-development practices
+* Trilingual in **English, French, and Arabic**
+* Interested in building secure systems—not only identifying vulnerabilities
+* Comfortable translating technical risks into practical engineering decisions
+
+---
+
+## Connect
+
+[Portfolio](https://jasonachkardiab.com) · [LinkedIn](https://www.linkedin.com/in/jason-achkar-diab) · [Email](mailto:jasonachkardiab@gmail.com)
