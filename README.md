@@ -87,7 +87,6 @@ Technical writeups and hands-on research covering:
 * Multi-tenant SaaS threat modeling
 * Secure CI/CD and software supply-chain security
 * Detection engineering and cloud breach analysis
-
 **[View the documentation website](https://docs.jasonachkardiab.com/)**
 ---
 
