@@ -60,7 +60,7 @@ A cloud security lab demonstrating:
 * CI/CD security gates and infrastructure drift detection
 * Human-approved SOAR containment design
 
-**[View the reviewer demo](https://sentinel-detection-pack.vercel.app)**
+**[View the reviewer demo](https://microsoft-sentinel-siem-detection.vercel.app/)**
 
 ---
 
@@ -87,7 +87,7 @@ Technical writeups and hands-on research covering:
 * Multi-tenant SaaS threat modeling
 * Secure CI/CD and software supply-chain security
 * Detection engineering and cloud breach analysis
-
+**[View the documentation website](https://docs.jasonachkardiab.com/)**
 ---
 
 ## Career Focus
