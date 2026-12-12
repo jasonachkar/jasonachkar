@@ -12,12 +12,15 @@ At **Genetec**, I work on developer platform security, access governance, infras
 
 ## Security products & research
 
-| Project | Focus | Explore |
-| :--- | :--- | :--- |
-| **ModelFence** | AI agent security · **111 detection rules** | [Website](https://modelfence.ca) · [Documentation](https://docs.modelfence.ca) |
-| **SecureObs** | Application and cloud security · **7 integrated scanners** | [Website](https://secureobs.com) · [Documentation](https://docs.secureobs.com) |
-| **LASA** | Linux attack surface analysis · Open source | [Source](https://github.com/jasonachkar/lasa) · [Documentation](https://lasa.secureobs.com) |
-| **Cybersecurity Writeups** | Security experiments · Runnable labs and source code | [Source](https://github.com/jasonachkar/cybersecurity-writeups) · [Research site](https://docs.jasonachkardiab.com/) |
+| [ModelFence](https://modelfence.ca) | [SecureObs](https://secureobs.com) |
+| :--- | :--- |
+| [![ModelFence website with an illustrative AI access graph](assets/modelfence.webp)](https://modelfence.ca) | [![SecureObs website with an illustrative security scan](assets/secureobs.webp)](https://secureobs.com) |
+| AI agent security · **111 detection rules** | Application and cloud security · **7 integrated scanners** |
+| [Website](https://modelfence.ca) · [Documentation](https://docs.modelfence.ca) | [Website](https://secureobs.com) · [Documentation](https://docs.secureobs.com) |
+| **[LASA](https://lasa.secureobs.com)** | **[Cybersecurity Writeups](https://docs.jasonachkardiab.com/)** |
+| [![LASA documentation with a sample terminal scan](assets/lasa.webp)](https://lasa.secureobs.com) | [![Cybersecurity Writeups research website](assets/cybersecurity-writeups.webp)](https://docs.jasonachkardiab.com/) |
+| Linux attack surface analysis · Open source | Security experiments · Runnable labs and source code |
+| [Source](https://github.com/jasonachkar/lasa) · [Documentation](https://lasa.secureobs.com) | [Source](https://github.com/jasonachkar/cybersecurity-writeups) · [Research site](https://docs.jasonachkardiab.com/) |
 
 ### ModelFence — AI agent security
 
