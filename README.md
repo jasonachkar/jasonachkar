@@ -69,6 +69,15 @@ I publish runnable experiments with source code, test results and known limitati
 
 ---
 
+## Development & roadmap
+
+[Security Engineering Roadmap](https://github.com/users/jasonachkar/projects/9) · Integration work, release milestones and verification across all four projects.
+
+| Project | Planning and evidence | Published work |
+| --- | --- | --- |
+| LASA | [Project board](https://github.com/users/jasonachkar/projects/7) · [Implementation history](https://github.com/jasonachkar/lasa/issues/90) | [Releases](https://github.com/jasonachkar/lasa/releases) |
+| Cybersecurity Writeups | [Research board](https://github.com/users/jasonachkar/projects/8) · [Lab history](https://github.com/jasonachkar/cybersecurity-writeups/issues/37) | [Articles and labs](https://docs.jasonachkardiab.com) |
+
 ## Technical focus
 
 | Area | Tools and practices |
